@@ -1,0 +1,2 @@
+# Eğer ek Python kütüphaneleri gerekirse buraya ekleyin.
+# Bu örnek için standart kütüphane kullanılıyor, bu dosya boş bırakılabilir.
